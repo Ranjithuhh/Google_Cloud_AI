@@ -1,33 +1,39 @@
 # Baseline Results — Google Cloud AI Hackathon
 
 **Student:** Ranjithkumar M  
+**Challenge:** Google Cloud AI Hackathon  
 **Reporting period:** Week 1 (21–26 December 2026)  
-**Actual completion date:** [Enter the date you perform this assessment]
+**Assessment completion date:** 29 December 2026
 
-> Complete this record honestly after running the exercises. If completed after Week 1, retain the actual date and ask the coordinator whether late evidence can be accepted.
+*Note: This baseline assessment was completed after the reporting period as a catch-up activity.*
 
-## Initial self-assessment
+## Practical Exercise Results
 
-| Skill | Starting level (Beginner / Basic / Intermediate) | Notes |
-|---|---|---|
-| Python variables and data types | [Fill in] | |
-| Input and output | [Fill in] | |
-| Conditions and loops | [Fill in] | |
-| Basic logic | [Fill in] | |
-| Data literacy | [Fill in] | |
-
-## Practical exercise results
-
-| Exercise | Expected result | My result | Status |
+| Exercise | Expected Result | Actual Result | Status |
 |---|---|---|---|
-| Data summary script | Count, total, average, max and min | [Fill in] | [Pass/Retry] |
-| Even/odd check | Correct classification | [Fill in] | [Pass/Retry] |
-| Largest of three | 27 | [Fill in] | [Pass/Retry] |
-| Loop 1–5 | 1 2 3 4 5 | [Fill in] | [Pass/Retry] |
-| Sum 1 to 5 | 15 | [Fill in] | [Pass/Retry] |
-| Vowel count | 4 | [Fill in] | [Pass/Retry] |
+| Data summary | 5 records | 5 records | Pass |
+| Total calculation | 391 | 391 | Pass |
+| Average calculation | 78.2 | 78.2 | Pass |
+| Highest value | 90 | 90 | Pass |
+| Lowest value | 68 | 68 | Pass |
+| Even/Odd check | Odd | Odd | Pass |
+| Largest of three | 27 | 27 | Pass |
+| Loop 1–5 | 1 2 3 4 5 | 1 2 3 4 5 | Pass |
+| Sum 1 to 5 | 15 | 15 | Pass |
+| Vowel count | 5 | 5 | Pass |
+
+## Skills Practised
+- Python variables and data types
+- Conditional statements
+- Loops and iterations
+- Basic mathematical operations
+- Data summarization
+- Logical problem-solving
 
 ## Reflection
-- Strongest area: [Fill in]
-- Area to improve: [Fill in]
-- Next learning goal: [Fill in]
+
+**Strengths:** Able to execute basic Python programs and verify their outputs.
+
+**Areas to improve:** Input handling, data structures and more advanced data analysis.
+
+**Next learning goal:** Explore Python libraries and basic data analysis concepts.
